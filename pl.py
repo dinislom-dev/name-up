@@ -18,3 +18,5 @@
 # date1= Date( 23,9,2011)
 # date1.yangioy(89)
 # print(date1.month)
+# print(iniyminiytnikiuy)
+a=10
